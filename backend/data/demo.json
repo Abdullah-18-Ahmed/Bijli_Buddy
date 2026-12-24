@@ -1,0 +1,11 @@
+{
+  "area":"Gulshan-e-Iqbal",
+  "language":"en",
+  "appliances":[
+    {"id":"ac","name":"AC","watts":1500,"quantity":1,"hours":5,"min_hours":2,"protected":false},
+    {"id":"fan","name":"Fan","watts":75,"quantity":2,"hours":12,"min_hours":8,"protected":false},
+    {"id":"fridge","name":"Refrigerator","watts":150,"quantity":1,"hours":8,"min_hours":8,"protected":true}
+  ],
+  "tasks":[{"id":"laundry","name":"Laundry","duration_min":60,"earliest":"08:00","preferred":"09:00","latest_finish":"13:00","priority":1}],
+  "reminder_settings":{"enabled":false,"lead_min":15}
+}

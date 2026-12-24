@@ -1,0 +1,5 @@
+[
+  {"area":"Gulshan-e-Iqbal","windows":[{"start":"09:00","end":"11:00"},{"start":"14:00","end":"16:00"}]},
+  {"area":"North Nazimabad","windows":[{"start":"10:00","end":"12:00"},{"start":"18:00","end":"20:00"}]},
+  {"area":"Saddar","windows":[{"start":"13:00","end":"14:00"}]}
+]

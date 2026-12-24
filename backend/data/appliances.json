@@ -1,0 +1,12 @@
+[
+  {"id":"ac","name":"AC","watts":1500},
+  {"id":"fan","name":"Fan","watts":75},
+  {"id":"led","name":"LED","watts":12},
+  {"id":"fridge","name":"Refrigerator","watts":150},
+  {"id":"washer","name":"Washer","watts":500},
+  {"id":"water-motor","name":"Water motor","watts":750},
+  {"id":"iron","name":"Iron","watts":1000},
+  {"id":"router","name":"Router","watts":15},
+  {"id":"tv","name":"TV","watts":100},
+  {"id":"laptop","name":"Laptop","watts":65}
+]
